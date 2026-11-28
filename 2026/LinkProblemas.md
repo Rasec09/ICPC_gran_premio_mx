@@ -9,3 +9,6 @@ https://codeforces.com/gym/106679
 
 Repechaje:  
 https://codeforces.com/gym/106710  
+
+ICPC Latin America Regional Contest (7 de Noviembre 2026):  
+https://codeforces.com/gym/106849
